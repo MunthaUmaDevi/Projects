@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href = "Todo.css" rel = "stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+</head>
+<body>
+    <div class = "container"> 
+        <img class = "signupimg" src="https://cdni.iconscout.com/illustration/premium/thumb/girl-signing-up-11638618-9472340.png" alt="SignupImage">
+        
+        <div class= "signup">
+            <h1 class = "heading">Sign Up</h1>
+            <input class = "input" placeholder = "Enter your Name" type = "text"/>
+            <input class = "input" placeholder = "Enter your Email" type = "text"/>
+            <input class = "input" id="pwd" name="pwd" placeholder = "Enter your Password" type = "password"/>
+            <i id = "Tick1" class="fa-solid fa-check"></i>
+            <span id="password-policy-msg" class="validation-message"></span>
+            <input class = "input" id="confirmpwd" name="pwd" placeholder = "Confirm your Pasword" type = "password"/>
+            <i id = "Tick2"class="fa-solid fa-check"></i>
+            <span id="confirm-msg" class="validation-message"></span> 
+           <p class="checkbox-container"> 
+                <input class = "checkbox" type="checkbox"/>
+                <label class = "checkboxlabel">I agree to Terms of Service and Privacy Policy.</label>
+            </p>
+            <button class = "button">Register</button>
+            
+            <p class = "another">Already have an account?<a class= "alreadyhaveanaccount" href="login.html">Log In</a></p>
+        </div>
+    </div>
+
+</body>
+<script src="Todo.js"></script>
+</html>

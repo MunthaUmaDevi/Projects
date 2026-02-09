@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href = "converter.css" rel = "stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    
+    <div class = container>
+        <h2>Corrency Converter</h2>
+        <div class = main_container>
+        <form class = "actualform">
+            <div class = ammount>
+                <p class = "label">Enter the Amount</p>
+                <input class = "input" value = "100" type = "text"/>
+            </div><br>
+            <div class = "dropdown">
+                <div class="from">
+                    <p class = "label">From</p>
+                    <div class="select_container">
+                        <img class = "flag" src = "https://flagcdn.com/64x48/in.png">
+                        <!-- <img class = "img" src = "https://flagsapi.com/IN/flat/64.png"> -->
+                        <select id = "from" name = "from" class = "select"></select>
+                    </div>
+                </div>
+                <div><i class="fa-solid fa-arrow-right-arrow-left"></i></div>
+                <div class="to">
+                    <p class = "label">To</p>
+                    <div class="select_container">
+                        <img class = "flag" src = "https://flagcdn.com/64x48/us.png">
+                        <select id = "to" name = "to" class = "select"></select>
+                    </div>
+                </div>
+
+            </div><br>
+            <div id = "msg" class = "label">80INR = 1USD</div><br>
+            <button class = "button">Get Exchange Rate</button>
+        </form>
+        </div>
+    </div>
+    <span class="fi fi-in"></span>
+</body>
+<script src="codes.js"></script>
+<script src="converter.js"></script>
+</html>

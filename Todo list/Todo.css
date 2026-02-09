@@ -1,0 +1,130 @@
+body{
+    background: linear-gradient(to right, #12c2e9, #c471ed, #f64f59);
+    display: flex;
+    justify-content: center; /* Centers horizontally */
+    align-items: center;
+    height: 100vh;
+}
+.heading{
+    margin:10px;
+}
+.container{
+    background:white;
+    height:500px;
+    width:1000px;
+    display:flex;
+}
+.login{
+    padding:20px;
+    margin:10px;
+    margin-left:20px;
+    max-height: 100%;
+    max-width: 50%; 
+    padding-top:60px;
+}
+.forgot_password{
+    margin:10px;
+    max-height: 100%;
+    max-width: 50%; 
+    padding-top:60px;
+}
+.forgot_password input{
+    margin:0px;
+    max-width:100%;
+}
+
+.signupimg{
+    max-height: 100%;
+    max-width: 50%;
+}
+.loginimg{
+    max-height: 100%;
+    max-width: 50%; 
+}
+.ForgotPassword{
+    display:flex;
+    /* align-items: center; */
+}
+.forgotpasswordimg{
+    max-height: 100%;
+    max-width: 35%; 
+}
+.forgot_password{
+    max-height:100%;
+
+    max-width:30%;
+}
+.forgot_password button{
+    margin-left:0px;
+    padding:10px;
+    border:2px solid white;
+    background:linear-gradient(to right, #12c2e9, #c471ed, #f64f59);
+    align-items: center;
+    cursor: pointer;
+    justify-content: center;
+    color:white;
+}
+.forgot_password button:hover{
+    opacity: 0.8;
+}   
+
+.input{
+    width:80%;
+    padding:10px;
+    margin:10px;
+}
+.checkbox{
+    transform: scale(1.5);
+    accent-color: green;
+}
+.checkbox-container{
+    margin-left:10px;
+}
+.checkboxlabel{
+    display:inline;
+}
+.validation-message{
+    color:red; 
+    height: 0; 
+    display:none;
+}
+#Tick1,#Tick2{
+    color:green;
+    display:none;
+}
+.button{
+    margin:10px;
+    padding:10px;
+    background:linear-gradient(to right, #12c2e9, #c471ed, #f64f59);
+    align-items: center;
+    justify-content: center;
+    color:white;
+    border:0px solid white;
+}
+.button:hover{
+    cursor: pointer;
+    opacity: 0.8;
+}
+.another{
+    margin-left:10px;
+    text-decoration:none;
+}
+.signup{
+    padding:10px;
+    margin:10px;
+    max-height: 100%;
+    max-width: 50%;
+}
+.alreadyhaveanaccount{
+    color:rgb(12, 121, 216);
+    cursor: pointer;
+}
+.forgot-link{
+    color:rgb(12, 121, 216);
+    cursor: pointer;
+    margin-left:125px;
+}
+
+.alreadyhaveanaccount:hover{
+    text-decoration: underline;
+}
